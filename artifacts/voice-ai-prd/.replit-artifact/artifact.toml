@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Voice AI Agent PRD"
+version = "1.0.0"
+id = "artifacts/voice-ai-prd"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 20928
+
+[services.development]
+run = "pnpm --filter @workspace/voice-ai-prd run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/voice-ai-prd", "run", "build" ]
+publicDir = "artifacts/voice-ai-prd/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "20928"
+BASE_PATH = "/"
