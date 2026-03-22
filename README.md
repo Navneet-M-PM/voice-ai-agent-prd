@@ -3,7 +3,7 @@
 
 > **A fully interactive product specification** demonstrating how a Voice AI Agent is designed, scoped, and delivered within a Software Dark Factory model — from problem statement to roadmap.
 
-🔗 **[Live Interactive PRD →](https://voice-ai-agent-prd.navneet-m-pm.replit.app)**
+🔗 **[Live Interactive PRD →](https://97577676-9a47-4424-9b10-dacab94c434a-00-2hbfzbp4ov7qz.picard.replit.dev)**
 
 ---
 
@@ -116,7 +116,7 @@ The spec itself describes a system built on: ASR/NLU engines, voice biometrics, 
 - Experience designing products at the intersection of AI, compliance, and customer experience
 - Comfortable operating across the full product lifecycle: discovery → spec → delivery → metrics
 
-📫 [Connect on LinkedIn](https://linkedin.com/in/navneet-m-pm) &nbsp;|&nbsp; 🌐 [Live PRD](https://voice-ai-agent-prd.navneet-m-pm.replit.app)
+📫 [Connect on LinkedIn](https://linkedin.com/in/navneet-m-pm) &nbsp;|&nbsp; 🌐 [Live PRD](https://97577676-9a47-4424-9b10-dacab94c434a-00-2hbfzbp4ov7qz.picard.replit.dev)
 
 ---
 
